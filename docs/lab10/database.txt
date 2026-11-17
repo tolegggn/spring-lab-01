@@ -1,0 +1,18 @@
+    username     |                        password_hash                         
+-----------------+--------------------------------------------------------------
+ user            | $2a$10$bpeYxSjZ4gQZdCute0mAfOAOhdyJqYdzTdWBy.RMDZNZh0IZgBHaq
+ admin           | $2a$10$qx7RcSbVId5tiNiZrtCshOK1ux3/2XoC013EPq3ZLKN/fCN3VV61G
+ reader_e9350011 | $2a$10$B4JxECoZb.GhR4AltzHeiOed8wdwK/QgNJUPavbLhLUzA4k3zcDfi
+ reader_0daeadbc | $2a$10$mEdMYtycZxdMo7.FKIdeRuJUmjqOTOl/33W/22RtXW9F7xKuqCgq6
+(4 rows)
+
+ version |              script               | success 
+---------+-----------------------------------+---------
+ 1       | V1__catalog.sql                   | t
+ 2       | V2__catalog_sample_data.sql       | t
+ 3       | V3__catalog_indexes.sql           | t
+ 4       | V4__catalog_constraints.sql       | t
+ 5       | V5__security.sql                  | t
+ 6       | V6__complete_genre_constraint.sql | t
+(6 rows)
+

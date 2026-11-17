@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <title th:text="#{book.new}">New book</title>
-    <link rel="stylesheet" th:href="@{/css/app.css}">
+    <link rel="stylesheet" th:href="@{/css/security.css}">
 </head>
 <body>
+<div th:replace="~{fragments/navigation :: navigation}"></div><main>
 
 <div class="lang-switch">
     <a th:href="@{/books/new(lang='en')}">English</a> |
@@ -76,5 +77,5 @@
     <a th:href="@{/books}" th:text="#{book.back}" style="margin-left: 1rem;">Back</a>
 </form>
 
-</body>
+</main></body>
 </html>

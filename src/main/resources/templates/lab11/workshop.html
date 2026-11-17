@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Token security workshop · Lab 11</title><link rel="stylesheet" th:href="@{/css/security.css}"></head>
+<body><div th:replace="~{fragments/navigation :: navigation}"></div><main>
+<p class="eyebrow">Lab 11 · JWT · OAuth/OIDC · RBAC · ABAC</p><h1>Who can access an invoice?</h1>
+<p class="lead">A workshop with synthetic data. These examples do not issue credentials or authenticate to a real identity provider.</p>
+<h2>A. Read the teaching JWT</h2><p>A signed compact JWT has three Base64URL parts: <code>header.payload.signature</code>. The handout sample is unsigned and must be rejected as a credential.</p>
+<pre>{
+  "header": {"alg": "RS256", "typ": "JWT", "kid": "training-key-01"},
+  "payload": {
+    "iss": "https://identity.example.edu", "sub": "user-1042",
+    "aud": "https://api.example.edu", "iat": 1794301200, "exp": 1794304800,
+    "scope": "invoices:read profile", "roles": ["finance-analyst"],
+    "department": "finance"
+  },
+  "signature": "absent — reject"
+}</pre>
+<aside>Decoding reveals content. It does not verify a signature, trust the issuer, check the audience or establish that a token is still valid.</aside>
+<h2>B. Validate before authorizing</h2><p>Trusted signature and allowed algorithm → expected issuer → this API's audience → expiry/not-before → access-token purpose → required scope → application policy. A broken signature, wrong issuer/audience, expired token or ID Token returns <strong>401</strong>; a valid access token without permission returns <strong>403</strong>.</p>
+<h2>C. Authorization Code + PKCE</h2>
+<ol><li>Client creates <code>code_verifier</code> and S256 <code>code_challenge</code>.</li><li>Client redirects to the authorization server with state, redirect URI, scopes and challenge.</li><li>User authenticates and gives consent.</li><li>Server redirects back with a short-lived authorization code.</li><li>Client verifies state and exchanges code + verifier at the token endpoint.</li><li>Authorization server returns tokens. Client calls the resource server with an access token; the API validates it and enforces policy.</li></ol>
+<p><strong>PKCE</strong> binds code redemption to the initiating client. <strong>State</strong> correlates the response and helps prevent login CSRF. The access token is for the API; the OIDC ID Token is for the client.</p>
+<section class="cards">
+<article><h2>D. Try RBAC</h2><label for="role">Role</label><select id="role"><option>viewer</option><option>finance-analyst</option><option>billing-admin</option></select>
+<label for="action">Requested action</label><select id="action"><option>invoices:read</option><option>invoices:update</option><option>reports:read</option><option>users:manage</option></select><button id="evaluate-rbac" type="button">Evaluate role</button><p id="rbac-result" role="status" aria-live="polite"></p></article>
+<article><h2>E. Try ABAC</h2><label for="department">Subject department</label><select id="department"><option>finance</option><option>sales</option></select>
+<p>Invoice department: <strong>finance</strong></p><label for="classification">Classification</label><select id="classification"><option>internal</option><option>public</option><option>confidential</option></select>
+<label><input id="managed" type="checkbox" checked> Managed device</label><button id="evaluate-abac" type="button">Evaluate attributes</button><p id="abac-result" role="status" aria-live="polite"></p></article>
+</section>
+<h2>F. Combine the checks</h2><p>For <code>GET /invoices/{id}</code>, authenticate the access token, require <code>invoices:read</code>, then enforce matching departments, an internal/public classification and a trusted managed-device signal. Log subject, action, resource ID, decision, reason, time and policy version. Never record the bearer token.</p>
+<p>The interactive policy cards demonstrate decisions only. Real access control runs on the resource server and obtains resource/device attributes from trusted sources.</p>
+</main><script th:src="@{/lab11/workshop.js}"></script></body></html>

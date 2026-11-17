@@ -4,6 +4,7 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Slice;
 import org.springframework.stereotype.Service;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.Arrays;
@@ -65,6 +66,7 @@ public class BookService {
 
     // Task 3.2: Bulk update requires @Transactional (write mode)
     @Transactional
+    @PreAuthorize("hasRole('ADMIN')")
     public int archiveOlderThan(int year) {
         return repository.archiveOlderThan(year);
     }
@@ -136,11 +138,13 @@ public class BookService {
     }
 
     @Transactional
+    @PreAuthorize("hasRole('ADMIN')")
     public Book create(Book book) {
         return create(book, book.author());
     }
 
     @Transactional
+    @PreAuthorize("hasRole('ADMIN')")
     public Book create(Book book, String authorName) {
         if (authorName != null && !authorName.isBlank()
                 && repository.existsByTitleIgnoreCaseAndAuthorNameIgnoreCase(book.title().trim(), authorName.trim())) {
@@ -156,11 +160,13 @@ public class BookService {
     }
 
     @Transactional
+    @PreAuthorize("hasRole('ADMIN')")
     public Book update(long id, Book updatedData) {
         return update(id, updatedData, updatedData.author());
     }
 
     @Transactional
+    @PreAuthorize("hasRole('ADMIN')")
     public Book update(long id, Book updatedData, String authorName) {
         Book existing = repository.findById(id)
                 .orElseThrow(() -> new BookNotFoundException(id));
@@ -180,6 +186,7 @@ public class BookService {
     }
 
     @Transactional
+    @PreAuthorize("hasRole('ADMIN')")
     public boolean delete(long id) {
         if (repository.existsById(id)) {
             repository.deleteById(id);

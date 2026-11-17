@@ -1,0 +1,25 @@
+test_abac_handout_matrix (test_policy_exercise.PolicyTests.test_abac_handout_matrix) ... ok
+test_audience_array (test_policy_exercise.PolicyTests.test_audience_array) ... ok
+test_department_policy (test_policy_exercise.PolicyTests.test_department_policy) ... ok
+test_device_policy (test_policy_exercise.PolicyTests.test_device_policy) ... ok
+test_expiry_boundary (test_policy_exercise.PolicyTests.test_expiry_boundary) ... ok
+test_future_issued_at (test_policy_exercise.PolicyTests.test_future_issued_at) ... ok
+test_id_token (test_policy_exercise.PolicyTests.test_id_token) ... ok
+test_malformed_time (test_policy_exercise.PolicyTests.test_malformed_time) ... ok
+test_missing_scope (test_policy_exercise.PolicyTests.test_missing_scope) ... ok
+test_missing_subject (test_policy_exercise.PolicyTests.test_missing_subject) ... ok
+test_not_before (test_policy_exercise.PolicyTests.test_not_before) ... ok
+test_rbac_handout_matrix (test_policy_exercise.PolicyTests.test_rbac_handout_matrix) ... ok
+test_resource_policy (test_policy_exercise.PolicyTests.test_resource_policy) ... ok
+test_scope_not_substring (test_policy_exercise.PolicyTests.test_scope_not_substring) ... ok
+test_synthetic_allowed_request (test_policy_exercise.PolicyTests.test_synthetic_allowed_request) ... ok
+test_unknown_device_denied (test_policy_exercise.PolicyTests.test_unknown_device_denied) ... ok
+test_unsigned_handout_rejected (test_policy_exercise.PolicyTests.test_unsigned_handout_rejected) ... ok
+test_wrong_algorithm (test_policy_exercise.PolicyTests.test_wrong_algorithm) ... ok
+test_wrong_audience (test_policy_exercise.PolicyTests.test_wrong_audience) ... ok
+test_wrong_issuer (test_policy_exercise.PolicyTests.test_wrong_issuer) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK

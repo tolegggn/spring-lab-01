@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Administration · Spring Lab</title><link rel="stylesheet" th:href="@{/css/security.css}"></head>
+<body><div th:replace="~{fragments/navigation :: navigation}"></div><main><p class="eyebrow">Lab 10 · Administrator area</p><h1>Registered users</h1><p>Roles and account status. Passwords and hashes are excluded from this page.</p>
+<table><thead><tr><th>Username</th><th>Roles</th><th>Enabled</th></tr></thead><tbody>
+<tr th:each="user : ${users}"><td th:text="${user.username}"></td><td th:text="${user.roles}"></td><td th:text="${user.enabled ? 'Yes' : 'No'}"></td></tr>
+</tbody></table></main></body></html>

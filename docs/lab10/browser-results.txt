@@ -1,0 +1,1 @@
+PASS: Chromium login, role-aware controls, real 403, registration errors, CSRF field and RBAC/ABAC interactions.

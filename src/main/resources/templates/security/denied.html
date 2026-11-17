@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>403 · Access denied</title><link rel="stylesheet" th:href="@{/css/security.css}"></head>
+<body><div th:replace="~{fragments/navigation :: navigation}"></div><main class="narrow"><p class="eyebrow">403 · Access denied</p><h1>This action is restricted</h1><p>Your account cannot access this page or the request did not include a valid CSRF token.</p><a class="button" th:href="@{/books}">Return to catalogue</a></main></body></html>

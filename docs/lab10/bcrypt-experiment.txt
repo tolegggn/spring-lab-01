@@ -1,0 +1,3 @@
+user=$2a$10$bpeYxSjZ4gQZdCute0mAfOAOhdyJqYdzTdWBy.RMDZNZh0IZgBHaq
+admin=$2a$10$qx7RcSbVId5tiNiZrtCshOK1ux3/2XoC013EPq3ZLKN/fCN3VV61G
+user_again=$2a$10$A3zjZMevRJQ3PJRuwc76su1gMB2AYBqjaST/lkJ6e/xSbf9klOYce

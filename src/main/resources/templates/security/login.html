@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sign in · Spring Lab</title><link rel="stylesheet" th:href="@{/css/security.css}"></head>
+<body><div th:replace="~{fragments/navigation :: navigation}"></div><main class="narrow"><p class="eyebrow">Lab 10 · Database authentication</p><h1>Welcome back</h1>
+<p>Sign in to access the catalogue.</p>
+<p class="notice error" th:if="${param.error}">Invalid username or password.</p>
+<p class="notice" th:if="${param.logout}">You have signed out.</p>
+<p class="notice" th:if="${param.registered}">Account created. You can now sign in.</p>
+<form th:action="@{/login}" method="post" class="panel">
+<label for="username">Username</label><input id="username" name="username" autocomplete="username" required autofocus>
+<label for="password">Password</label><input id="password" type="password" name="password" autocomplete="current-password" required>
+<button type="submit">Sign in</button></form>
+<p>New here? <a th:href="@{/register}">Create a reader account</a>.</p>
+</main></body></html>

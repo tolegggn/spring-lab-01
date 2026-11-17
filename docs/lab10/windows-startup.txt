@@ -1,0 +1,107 @@
+====================================================
+Starting Spring Boot Server on http://localhost:8080
+Local PostgreSQL port: 15432
+Keep this window OPEN while testing in browser!
+====================================================
+Using Java from: "C:\Users\erbol\.jdks\temurin-25.0.5"
+javac 25.0.5
+[INFO] Scanning for projects...
+[INFO]
+[INFO] -----------------------< kz.iitu:spring-lab-01 >------------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ spring-lab-01 ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 25 resources from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ spring-lab-01 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 53 source files with javac [debug parameters release 25] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ spring-lab-01 ---
+[INFO] skip non existing resourceDirectory C:\Users\erbol\Downloads\Labs10_11_Tolegen_Alikhan_2406-IS\spring-lab-01\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ spring-lab-01 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug parameters release 25] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ spring-lab-01 ---
+[INFO] Tests are skipped.
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ spring-lab-01 ---
+[INFO] Building jar: C:\Users\erbol\Downloads\Labs10_11_Tolegen_Alikhan_2406-IS\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ spring-lab-01 ---
+[INFO] Replacing main artifact C:\Users\erbol\Downloads\Labs10_11_Tolegen_Alikhan_2406-IS\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\erbol\Downloads\Labs10_11_Tolegen_Alikhan_2406-IS\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.118 s
+[INFO] Finished at: 2026-11-17T06:22:20+05:00
+[INFO] ------------------------------------------------------------------------
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-17T06:22:21.319+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Starting SpringLab01Application v0.0.1-SNAPSHOT using Java 25.0.5 with PID 23620 (C:\Users\erbol\Downloads\Labs10_11_Tolegen_Alikhan_2406-IS\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar started by erbol in C:\Users\erbol\Downloads\Labs10_11_Tolegen_Alikhan_2406-IS\spring-lab-01)
+2026-11-17T06:22:21.322+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : No active profile set, falling back to 1 default profile: "dev"
+2026-11-17T06:22:22.222+05:00  INFO 23620 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-17T06:22:22.276+05:00  INFO 23620 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 5 JPA repository interfaces.
+2026-11-17T06:22:23.160+05:00  INFO 23620 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-17T06:22:23.176+05:00  INFO 23620 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-17T06:22:23.177+05:00  INFO 23620 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-17T06:22:23.202+05:00  INFO 23620 --- [spring-lab-01] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1836 ms
+2026-11-17T06:22:23.505+05:00  INFO 23620 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-17T06:22:23.734+05:00  INFO 23620 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@305552d6
+2026-11-17T06:22:23.736+05:00  INFO 23620 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-17T06:22:23.756+05:00  INFO 23620 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:15432/springlab (PostgreSQL 16.16)
+2026-11-17T06:22:23.820+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-11-17T06:22:23.824+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.019s)
+2026-11-17T06:22:23.841+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-11-17T06:22:23.900+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-11-17T06:22:23.914+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - catalog"
+2026-11-17T06:22:23.965+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - catalog sample data"
+2026-11-17T06:22:23.989+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - catalog indexes"
+2026-11-17T06:22:24.019+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - catalog constraints"
+2026-11-17T06:22:24.042+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
+2026-11-17T06:22:24.075+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - complete genre constraint"
+2026-11-17T06:22:24.097+05:00  INFO 23620 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.094s)
+2026-11-17T06:22:24.183+05:00  INFO 23620 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-17T06:22:24.233+05:00  INFO 23620 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-17T06:22:24.615+05:00  INFO 23620 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-17T06:22:24.696+05:00  INFO 23620 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+        Database JDBC URL [jdbc:postgresql://127.0.0.1:15432/springlab]
+        Database driver: PostgreSQL JDBC Driver
+        Database dialect: PostgreSQLDialect
+        Database version: 16.16
+        Default catalog/schema: springlab/public
+        Autocommit mode: undefined/unknown
+        Isolation level: READ_COMMITTED [default READ_COMMITTED]
+        JDBC fetch size: none
+        Pool: DataSourceConnectionProvider
+        Minimum pool size: undefined/unknown
+        Maximum pool size: undefined/unknown
+2026-11-17T06:22:25.589+05:00  INFO 23620 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-17T06:22:25.627+05:00  INFO 23620 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-17T06:22:25.684+05:00  INFO 23620 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-17T06:22:26.318+05:00  INFO 23620 --- [spring-lab-01] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 2026-11-17 06:22:26 1. Constructor called
+2026-11-17T06:22:26.320+05:00  INFO 23620 --- [spring-lab-01] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 2026-11-17 06:22:26 2. @PostConstruct executed
+2026-11-17T06:22:26.570+05:00  INFO 23620 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-11-17T06:22:26.703+05:00  INFO 23620 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-11-17T06:22:27.179+05:00  INFO 23620 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-17T06:22:27.298+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Started SpringLab01Application in 6.262 seconds (process running for 6.805)
+2026-11-17T06:22:27.301+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.config.ContainerReport  : Bean definitions in total: 410
+2026-11-17T06:22:27.301+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.config.ContainerReport  : Notifier implementations: [console, email, noopNotifier, reversed]
+2026-11-17T06:22:27.301+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.config.ContainerReport  : Type of the notificationService bean: kz.iitu.springlab.notify.NotificationService
+2026-11-17T06:22:27.301+05:00  INFO 23620 --- [spring-lab-01] [           main] k.iitu.springlab.config.ContainerReport  :  bean: noopNotifier
+2026-11-17T06:22:27.302+05:00  WARN 23620 --- [spring-lab-01] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-17T06:22:27.302+05:00  WARN 23620 --- [spring-lab-01] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'

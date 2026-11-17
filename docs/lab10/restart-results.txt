@@ -1,0 +1,1 @@
+PASS: Linux start-local.sh; PostgreSQL reused; root application restarted; no migration necessary; persisted counts unchanged (migrations|books|users): 6|8|4; home/login/workshop HTTP 200.

@@ -69,4 +69,11 @@ public class BookPageController {
         model.addAttribute("book", book);
         return "books/details";
     }
+
+    @PostMapping("/{id}/delete")
+    public String delete(@PathVariable long id, RedirectAttributes redirect) {
+        service.delete(id);
+        redirect.addFlashAttribute("message", "Book deleted");
+        return "redirect:/books";
+    }
 }

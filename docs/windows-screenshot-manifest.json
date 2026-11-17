@@ -1,0 +1,57 @@
+[
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.20.jpeg",
+    "report_file": "lab10/screenshots/windows/01-login.jpeg",
+    "sha256": "f56b2fddbedc0f1214cfbc75f981a52f6c6a35235d66e752c6c7582738486f23"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.20 (1).jpeg",
+    "report_file": "lab10/screenshots/windows/02-user-admin-forbidden.jpeg",
+    "sha256": "13cec114f742a7f70a9e549e96d6a44bd724eb3c843e236c6de216b0186884a9"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.20 (2).jpeg",
+    "report_file": "lab10/screenshots/windows/03-registered-reader.jpeg",
+    "sha256": "3a89151750c8db796335ac16ba27090dbc3e8128d42f9387740bcb16e0f1fa09"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.20 (3).jpeg",
+    "report_file": "lab10/screenshots/windows/04-registration-duplicate.jpeg",
+    "sha256": "77fa99d7758d113b43003aabf62286b77b287b5d6f47418fb01406bfc37b1f30"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.20 (4).jpeg",
+    "report_file": "lab10/screenshots/windows/05-admin-users.jpeg",
+    "sha256": "6cb29cd9fdedc9329081d9c9f3cf4f0ee496f502096c8901bae487f3451f2deb"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.21.jpeg",
+    "report_file": "lab10/screenshots/windows/06-postgresql-users-roles.jpeg",
+    "sha256": "ce89f8da89d58dcfdd40f4708c4d3e68b9da274700079ac93d2c7a5728fa3226"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.21 (1).jpeg",
+    "report_file": "lab10/screenshots/windows/07-csrf-hidden-field.jpeg",
+    "sha256": "a500cb3a03d8725e9b20d75a5b9f72fb9276ed79af292fb69606f481d7774937"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.21 (2).jpeg",
+    "report_file": "lab10/screenshots/windows/08-csrf-forbidden.jpeg",
+    "sha256": "5f6354ffd225fbfcc2d5404332449cb03df7c66a2f8027b93fab16f6e54a265a"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.21 (3).jpeg",
+    "report_file": "lab10/screenshots/windows/09-book-created.jpeg",
+    "sha256": "4fc633851234b46bcccadb3571b01e42c74dd0d69f876289a401d6cf032a6104"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.21 (4).jpeg",
+    "report_file": "lab11/screenshots/windows/01-rbac-deny-abac-allow.jpeg",
+    "sha256": "58ce1723b12170b086fd129c969f1cb362a918818f3668821148807a89263a8a"
+  },
+  {
+    "original_name": "WhatsApp Image 2026-11-17 at 07.41.21 (5).jpeg",
+    "report_file": "lab11/screenshots/windows/02-abac-unmanaged-deny.jpeg",
+    "sha256": "e2db78050f8d82b19db74e86b3172194d89331838ac69de804cc222aaef4e713"
+  }
+]

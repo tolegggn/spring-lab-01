@@ -1,0 +1,51 @@
+{
+  "access_matrix": [
+    {
+      "request": "GET /",
+      "anonymous": 200,
+      "user": 200,
+      "admin": 200
+    },
+    {
+      "request": "GET /books",
+      "anonymous": 302,
+      "user": 200,
+      "admin": 200
+    },
+    {
+      "request": "GET /admin",
+      "anonymous": 302,
+      "user": 403,
+      "admin": 200
+    },
+    {
+      "request": "GET /nowhere",
+      "anonymous": 302,
+      "user": 403,
+      "admin": 403
+    },
+    {
+      "request": "POST /books (valid CSRF)",
+      "anonymous": 302,
+      "user": 403,
+      "admin": 302
+    }
+  ],
+  "csrf": {
+    "login_without_token": 403,
+    "authenticated_post_without_token": 403,
+    "authenticated_post_with_token": 302,
+    "field": "_csrf",
+    "token_prefix": "7bQE26fC"
+  },
+  "registration": {
+    "username": "reader_0daeadbc",
+    "duplicate_rejected": true,
+    "cannot_self_assign_admin": true
+  },
+  "logout": {
+    "without_csrf": 403,
+    "with_csrf": 302
+  },
+  "result": "PASS"
+}

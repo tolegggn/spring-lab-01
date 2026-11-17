@@ -1,0 +1,6 @@
+/books: status=401, Location=-
+/api/books: status=401, Location=-
+/login: status=200, Location=-
+Default username: user; password generated in application log.
+Generated password log line present: True
+/books with browser Accept=text/html: status=302, Location=http://127.0.0.1:8080/login

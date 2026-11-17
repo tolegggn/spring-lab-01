@@ -1,0 +1,14 @@
+digraph OAuth {
+  graph [rankdir=LR, bgcolor="#f3f7f6", pad="0.4", nodesep="0.7", ranksep="1.2"];
+  node [shape=box, style="rounded,filled", fillcolor="white", color="#126b58", fontname="DejaVu Sans", fontsize=13, margin="0.2"];
+  edge [fontname="DejaVu Sans", fontsize=10, color="#526774", fontcolor="#182d37"];
+  client [label="Client\n1. Create verifier + S256 challenge"];
+  auth [label="Authorization server\n3. User authenticates and consents"];
+  api [label="Resource server / finance API\nValidate token, scope and ABAC"];
+  client -> auth [label="2. Authorization request\nstate, redirect URI, scopes, challenge"];
+  auth -> client [label="4. Code + state (registered redirect)"];
+  client -> auth [label="5. Check state; exchange code + verifier"];
+  auth -> client [label="6. Access token (+ OIDC ID Token for client)"];
+  client -> api [label="7. GET /invoices/42\nBearer access token"];
+  api -> client [label="Invoice / 401 / 403"];
+}

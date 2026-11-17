@@ -1,0 +1,12 @@
+Task A: illustrative unsigned sample -> Decision(status=401, reason='untrusted signature or algorithm')
+iat: 2026-11-10T09:00:00+00:00
+exp: 2026-11-10T10:00:00+00:00
+Task D: Alex viewer invoices:read ALLOW
+Task D: Alex viewer invoices:update DENY
+Task D: Sam finance-analyst reports:read ALLOW
+Task D: Riley billing-admin users:manage ALLOW
+Task E: 1 (True, 'all conditions hold')
+Task E: 2 (False, 'department mismatch')
+Task E: 3 (False, 'classification not permitted')
+Task E: 4 (False, 'device unmanaged')
+Task F: trusted synthetic access-token fixture -> Decision(status=200, reason='all conditions hold')

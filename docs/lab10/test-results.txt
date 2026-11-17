@@ -1,0 +1,7 @@
+kz.iitu.springlab.BookControllerTest: tests=13, failures=0, errors=0, skipped=0
+kz.iitu.springlab.BookFormValidationTest: tests=9, failures=0, errors=0, skipped=0
+kz.iitu.springlab.Lab8PersistenceTest: tests=2, failures=0, errors=0, skipped=0
+kz.iitu.springlab.SecurityIntegrationTest: tests=12, failures=0, errors=0, skipped=0
+kz.iitu.springlab.SpringLab01ApplicationTests: tests=1, failures=0, errors=0, skipped=0
+Standalone lab9: 10 tests, failures=0, errors=0, skipped=0.
+Lab11 Python: 20 tests, OK.

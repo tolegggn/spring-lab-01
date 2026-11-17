@@ -38,3 +38,10 @@ Report_*.docx
 Report_*.html
 Report_*.pdf
 
+### Local lab runtime ###
+__pycache__/
+*.pyc
+cookies.txt
+data/
+.tools/
+

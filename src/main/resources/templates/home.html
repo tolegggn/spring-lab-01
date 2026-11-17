@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Spring Lab · Catalogue & security</title><link rel="stylesheet" th:href="@{/css/security.css}"></head>
+<body><div th:replace="~{fragments/navigation :: navigation}"></div><main>
+<p class="eyebrow">Tolegen Alikhan · 2406-IS · Variant 2</p>
+<h1>A catalogue with access under control.</h1>
+<p class="lead">Explore the book catalogue, database accounts and role permissions. Learn how tokens and access policies work using synthetic examples.</p>
+<section class="cards">
+<article><span class="badge">Lab 10</span><h2>Secure catalogue</h2><p>Sign in to browse books. Administrators can add and delete books and view registered users.</p><a class="button" th:href="@{/books}">Open catalogue</a></article>
+<article><span class="badge">Variant 2</span><h2>Create an account</h2><p>Register a reader account. Your password is hashed before it is stored; new accounts receive the USER role.</p><a class="button secondary" th:href="@{/register}">Register</a></article>
+<article><span class="badge">Lab 11</span><h2>Token security workshop</h2><p>Read a teaching JWT, follow the OAuth flow and compare role and attribute policies.</p><a class="button secondary" th:href="@{/lab11}">Open workshop</a></article>
+</section>
+<aside>Local teaching accounts: <code>user / user123</code> and <code>admin / admin123</code>. Use these sample passwords only for this lab.</aside>
+</main></body></html>

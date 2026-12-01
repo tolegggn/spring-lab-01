@@ -2,7 +2,7 @@
 
 A Spring Boot 3.5 task-management API. The assigned example, `1+1=2`, is used as a task title. The HTTP test creates two records with that title and reads each by its generated ID.
 
-[First-person lab report (Word)](report/Laboratory_Work_12_Report_EN.docx) · [Screenshots](report/screenshots)
+[First-person lab report (PDF)](report/Laboratory_Work_12_Report_EN.pdf) · [Word version](report/Laboratory_Work_12_Report_EN.docx) · [Screenshots](report/screenshots)
 
 ## Run the application
 

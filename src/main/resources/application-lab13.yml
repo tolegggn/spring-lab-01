@@ -1,0 +1,26 @@
+spring:
+  cache:
+    type: redis
+    cache-names: books
+    redis:
+      time-to-live: 10m
+      cache-null-values: false
+  jpa:
+    open-in-view: false
+  task:
+    execution:
+      thread-name-prefix: async-
+      pool:
+        core-size: 4
+        max-size: 8
+        queue-capacity: 50
+    scheduling:
+      thread-name-prefix: sched-
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,caches,metrics
